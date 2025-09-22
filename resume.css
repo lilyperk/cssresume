@@ -1,0 +1,37 @@
+h1{ color: Orange; }
+
+h1{font-family: "Josefin Sans", sans-serif;
+  font-weight: 600;
+  font-style: normal;}
+
+h1 { letter-spacing: 5px;}
+
+h1 {text-shadow: 2px 2px black;}
+
+h2 { color: DodgerBlue; }
+
+h2 {font-family: "Josefin Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;}
+
+ul {
+  list-style-image: url('pawprint.png');
+}
+
+body { background-color: #D7E1FA;}
+
+a:link {
+  color: #460E75;
+}
+
+a:visited {
+  color: #7D0F32;
+}
+
+a:hover {
+  color: #FF00FF;
+}
+
+a:active {
+  color: #1B5931;
+}
